@@ -72,7 +72,7 @@ while True:
     conversation_history.append({"role": "user", "content": context_message})
 
     data = {
-        "model": "llama-3.1-8b-instant",
+        "model": "openai/gpt-oss-20b",
         "messages": conversation_history
     }
 
